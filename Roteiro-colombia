@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌈 Colombia Gay — Mai 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --coral: #FF5E57;
+    --gold: #FFD166;
+    --teal: #06D6A0;
+    --ocean: #118AB2;
+    --deep: #073B4C;
+    --pink: #FF6B9D;
+    --lavender: #C77DFF;
+    --cream: #FFF8F0;
+    --dark: #0D1B2A;
+  }
+
+- { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+font-family: ‘DM Sans’, sans-serif;
+background: var(–dark);
+color: var(–cream);
+min-height: 100vh;
+overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+min-height: 100vh;
+background: linear-gradient(135deg, #0D1B2A 0%, #073B4C 40%, #0a2540 70%, #0D1B2A 100%);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 40px 20px;
+position: relative;
+overflow: hidden;
+}
+
+.hero::before {
+content: ‘’;
+position: absolute;
+width: 600px; height: 600px;
+background: radial-gradient(circle, rgba(255,94,87,0.15) 0%, transparent 70%);
+top: -100px; left: -100px;
+border-radius: 50%;
+}
+
+.hero::after {
+content: ‘’;
+position: absolute;
+width: 500px; height: 500px;
+background: radial-gradient(circle, rgba(6,214,160,0.1) 0%, transparent 70%);
+bottom: -100px; right: -50px;
+border-radius: 50%;
+}
+
+.flag-bar {
+display: flex;
+gap: 0;
+border-radius: 50px;
+overflow: hidden;
+margin-bottom: 32px;
+height: 6px;
+width: 200px;
+}
+
+.flag-bar span {
+flex: 1;
+display: block;
+}
+
+.hero-eyebrow {
+font-family: ‘Space Mono’, monospace;
+font-size: 11px;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: var(–teal);
+margin-bottom: 16px;
+opacity: 0.9;
+}
+
+.hero-title {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(56px, 12vw, 120px);
+font-weight: 900;
+line-height: 0.9;
+margin-bottom: 8px;
+background: linear-gradient(135deg, var(–coral), var(–gold), var(–teal));
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+
+.hero-subtitle {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(18px, 4vw, 28px);
+font-style: italic;
+color: var(–gold);
+margin-bottom: 32px;
+opacity: 0.9;
+}
+
+.hero-tags {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+justify-content: center;
+margin-bottom: 48px;
+}
+
+.tag {
+padding: 8px 18px;
+border-radius: 50px;
+font-size: 13px;
+font-weight: 500;
+border: 1px solid rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+}
+
+.tag-coral { background: rgba(255,94,87,0.2); border-color: var(–coral); color: var(–coral); }
+.tag-gold { background: rgba(255,209,102,0.15); border-color: var(–gold); color: var(–gold); }
+.tag-teal { background: rgba(6,214,160,0.15); border-color: var(–teal); color: var(–teal); }
+.tag-pink { background: rgba(255,107,157,0.15); border-color: var(–pink); color: var(–pink); }
+.tag-ocean { background: rgba(17,138,178,0.2); border-color: var(–ocean); color: #5BC0E8; }
+.tag-lav { background: rgba(199,125,255,0.15); border-color: var(–lavender); color: var(–lavender); }
+
+.flight-banner {
+background: rgba(255,255,255,0.05);
+border: 1px solid rgba(255,255,255,0.1);
+border-radius: 16px;
+padding: 20px 28px;
+max-width: 600px;
+width: 100%;
+backdrop-filter: blur(10px);
+}
+
+.flight-banner h3 {
+font-family: ‘Space Mono’, monospace;
+font-size: 10px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: var(–teal);
+margin-bottom: 12px;
+}
+
+.flight-row {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 8px 0;
+border-bottom: 1px solid rgba(255,255,255,0.06);
+font-size: 13px;
+gap: 8px;
+}
+
+.flight-row:last-child { border-bottom: none; }
+
+.flight-route {
+font-family: ‘Space Mono’, monospace;
+font-size: 12px;
+color: var(–gold);
+font-weight: 700;
+white-space: nowrap;
+}
+
+.flight-time {
+color: rgba(255,255,255,0.5);
+font-size: 11px;
+text-align: right;
+}
+
+/* SECTION */
+.section {
+max-width: 780px;
+margin: 0 auto;
+padding: 60px 20px 0;
+}
+
+.city-header {
+text-align: center;
+padding: 60px 20px 40px;
+position: relative;
+}
+
+.city-name {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(42px, 8vw, 80px);
+font-weight: 900;
+line-height: 1;
+margin-bottom: 8px;
+}
+
+.city-sub {
+font-family: ‘Space Mono’, monospace;
+font-size: 11px;
+letter-spacing: 4px;
+text-transform: uppercase;
+opacity: 0.5;
+margin-bottom: 16px;
+}
+
+.city-dates {
+display: inline-block;
+padding: 8px 20px;
+border-radius: 50px;
+font-size: 13px;
+font-weight: 600;
+}
+
+.cartagena .city-name { color: var(–coral); }
+.cartagena .city-dates { background: rgba(255,94,87,0.15); border: 1px solid rgba(255,94,87,0.3); color: var(–coral); }
+
+.sanandres .city-name { color: var(–teal); }
+.sanandres .city-dates { background: rgba(6,214,160,0.15); border: 1px solid rgba(6,214,160,0.3); color: var(–teal); }
+
+.city-divider {
+height: 1px;
+background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+margin: 0 20px 0;
+}
+
+/* DAY BLOCK */
+.day-block {
+margin: 0 20px 32px;
+border-radius: 20px;
+overflow: hidden;
+background: rgba(255,255,255,0.03);
+border: 1px solid rgba(255,255,255,0.07);
+}
+
+.day-header {
+padding: 18px 24px;
+display: flex;
+align-items: center;
+gap: 14px;
+cursor: pointer;
+user-select: none;
+transition: background 0.2s;
+}
+
+.day-header:hover { background: rgba(255,255,255,0.03); }
+
+.day-pill {
+font-family: ‘Space Mono’, monospace;
+font-size: 10px;
+font-weight: 700;
+letter-spacing: 2px;
+text-transform: uppercase;
+padding: 5px 12px;
+border-radius: 50px;
+white-space: nowrap;
+}
+
+.cartagena-day .day-pill { background: rgba(255,94,87,0.2); color: var(–coral); border: 1px solid rgba(255,94,87,0.3); }
+.sanandres-day .day-pill { background: rgba(6,214,160,0.15); color: var(–teal); border: 1px solid rgba(6,214,160,0.3); }
+
+.day-title {
+flex: 1;
+font-size: 15px;
+font-weight: 600;
+color: rgba(255,255,255,0.9);
+}
+
+.day-toggle {
+font-size: 18px;
+opacity: 0.4;
+transition: transform 0.3s, opacity 0.2s;
+}
+
+.day-block.open .day-toggle { transform: rotate(180deg); opacity: 0.7; }
+
+.day-content {
+display: none;
+padding: 0 20px 20px;
+}
+
+.day-block.open .day-content { display: block; }
+
+/* ACTIVITY CARD */
+.section-label {
+font-family: ‘Space Mono’, monospace;
+font-size: 9px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: rgba(255,255,255,0.3);
+margin: 20px 0 10px;
+padding-left: 4px;
+}
+
+.activity-card {
+background: rgba(255,255,255,0.04);
+border: 1px solid rgba(255,255,255,0.08);
+border-radius: 14px;
+padding: 16px 18px;
+margin-bottom: 10px;
+display: flex;
+gap: 14px;
+align-items: flex-start;
+transition: all 0.2s;
+cursor: pointer;
+position: relative;
+}
+
+.activity-card:hover {
+background: rgba(255,255,255,0.07);
+border-color: rgba(255,255,255,0.15);
+transform: translateY(-1px);
+}
+
+.activity-card.checked {
+opacity: 0.45;
+text-decoration: line-through;
+}
+
+.activity-card.checked .check-box {
+background: var(–teal);
+border-color: var(–teal);
+}
+
+.activity-card.checked .check-box::after {
+content: ‘✓’;
+color: var(–dark);
+font-size: 12px;
+font-weight: 700;
+}
+
+.check-box {
+width: 22px;
+height: 22px;
+min-width: 22px;
+border: 1.5px solid rgba(255,255,255,0.2);
+border-radius: 6px;
+margin-top: 1px;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: all 0.2s;
+}
+
+.activity-emoji {
+font-size: 20px;
+min-width: 24px;
+margin-top: 1px;
+}
+
+.activity-info { flex: 1; }
+
+.activity-name {
+font-weight: 600;
+font-size: 14px;
+margin-bottom: 3px;
+color: rgba(255,255,255,0.95);
+}
+
+.activity-desc {
+font-size: 12px;
+color: rgba(255,255,255,0.45);
+line-height: 1.5;
+}
+
+.activity-badge {
+font-size: 10px;
+padding: 3px 9px;
+border-radius: 50px;
+font-weight: 600;
+white-space: nowrap;
+align-self: center;
+}
+
+.badge-must { background: rgba(255,94,87,0.2); color: var(–coral); border: 1px solid rgba(255,94,87,0.25); }
+.badge-gay { background: rgba(199,125,255,0.2); color: var(–lavender); border: 1px solid rgba(199,125,255,0.25); }
+.badge-food { background: rgba(255,209,102,0.15); color: var(–gold); border: 1px solid rgba(255,209,102,0.2); }
+.badge-beach { background: rgba(17,138,178,0.2); color: #5BC0E8; border: 1px solid rgba(17,138,178,0.25); }
+.badge-night { background: rgba(255,107,157,0.15); color: var(–pink); border: 1px solid rgba(255,107,157,0.2); }
+.badge-tour { background: rgba(6,214,160,0.12); color: var(–teal); border: 1px solid rgba(6,214,160,0.2); }
+
+/* ALERT BOX */
+.alert-box {
+border-radius: 12px;
+padding: 14px 18px;
+margin: 14px 0 4px;
+font-size: 13px;
+line-height: 1.6;
+border-left: 3px solid;
+}
+
+.alert-tip { background: rgba(6,214,160,0.08); border-color: var(–teal); color: rgba(255,255,255,0.7); }
+.alert-warn { background: rgba(255,209,102,0.08); border-color: var(–gold); color: rgba(255,255,255,0.7); }
+.alert-hot { background: rgba(255,107,157,0.08); border-color: var(–pink); color: rgba(255,255,255,0.7); }
+
+.alert-box strong { color: rgba(255,255,255,0.95); }
+.alert-weather { background: rgba(17,138,178,0.1); border-color: #5BC0E8; color: rgba(255,255,255,0.7); }
+
+/* NOTES */
+.notes-section {
+margin: 0 20px 60px;
+background: rgba(255,255,255,0.02);
+border: 1px dashed rgba(255,255,255,0.1);
+border-radius: 16px;
+padding: 20px;
+}
+
+.notes-label {
+font-family: ‘Space Mono’, monospace;
+font-size: 10px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: var(–gold);
+margin-bottom: 12px;
+}
+
+.notes-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+
+@media (max-width: 500px) {
+.notes-grid { grid-template-columns: 1fr; }
+.flight-row { flex-direction: column; gap: 4px; align-items: flex-start; }
+}
+
+.note-card {
+background: rgba(255,255,255,0.04);
+border-radius: 10px;
+padding: 14px;
+font-size: 12px;
+}
+
+.note-title {
+font-size: 11px;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 1px;
+margin-bottom: 6px;
+opacity: 0.6;
+}
+
+.note-text { color: rgba(255,255,255,0.65); line-height: 1.6; }
+
+/* FOOTER */
+footer {
+text-align: center;
+padding: 60px 20px 40px;
+font-family: ‘Space Mono’, monospace;
+font-size: 11px;
+color: rgba(255,255,255,0.2);
+letter-spacing: 2px;
+}
+
+/* PROGRESS */
+.progress-bar-wrap {
+position: fixed;
+top: 0; left: 0; right: 0;
+height: 3px;
+background: rgba(255,255,255,0.05);
+z-index: 100;
+}
+
+.progress-bar {
+height: 100%;
+background: linear-gradient(90deg, var(–coral), var(–gold), var(–teal));
+transition: width 0.3s;
+width: 0%;
+}
+
+/* CHECKED COUNT */
+.counter-badge {
+position: fixed;
+bottom: 24px;
+right: 24px;
+background: var(–deep);
+border: 1px solid rgba(255,255,255,0.15);
+border-radius: 50px;
+padding: 10px 18px;
+font-family: ‘Space Mono’, monospace;
+font-size: 12px;
+color: var(–teal);
+backdrop-filter: blur(10px);
+z-index: 50;
+transition: all 0.3s;
+}
+
+/* SCROLL ANIMATE */
+.fade-in {
+opacity: 0;
+transform: translateY(16px);
+transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.fade-in.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* CITY SEPARATOR */
+.transition-card {
+margin: 0 20px 32px;
+background: linear-gradient(135deg, rgba(17,138,178,0.15), rgba(6,214,160,0.1));
+border: 1px solid rgba(17,138,178,0.25);
+border-radius: 16px;
+padding: 20px 24px;
+display: flex;
+align-items: center;
+gap: 16px;
+}
+
+.transition-icon { font-size: 28px; }
+
+.transition-text h4 {
+font-size: 14px;
+font-weight: 600;
+margin-bottom: 4px;
+color: rgba(255,255,255,0.9);
+}
+
+.transition-text p {
+font-size: 12px;
+color: rgba(255,255,255,0.45);
+}
+</style>
+
+</head>
+<body>
+
+<div class="progress-bar-wrap"><div class="progress-bar" id="progressBar"></div></div>
+<div class="counter-badge" id="counter">☑ 0 feitos</div>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div style="display:flex;gap:0;border-radius:50px;overflow:hidden;margin-bottom:28px;height:5px;width:180px;">
+    <span style="flex:1;background:#FF0018;"></span>
+    <span style="flex:1;background:#FF7700;"></span>
+    <span style="flex:1;background:#FFFF00;"></span>
+    <span style="flex:1;background:#00B200;"></span>
+    <span style="flex:1;background:#0000FF;"></span>
+    <span style="flex:1;background:#8B00FF;"></span>
+  </div>
+
+  <div class="hero-eyebrow">Roteiro Gay-Friendly · Caribe Colombiano</div>
+  <div class="hero-title">Colombia</div>
+  <div class="hero-subtitle">9 – 17 de maio de 2025</div>
+
+  <div class="hero-tags">
+    <span class="tag tag-coral">🌈 4 amigos</span>
+    <span class="tag tag-ocean">✈️ Cartagena + San Andrés</span>
+    <span class="tag tag-teal">🐠 Mar das Sete Cores</span>
+    <span class="tag tag-pink">🎉 Festa & LGBTQ+</span>
+    <span class="tag tag-gold">🦞 Frutos do Mar</span>
+    <span class="tag tag-lav">💜 Gay-Friendly</span>
+  </div>
+
+  <div class="flight-banner">
+    <h3>✈ Logística de Voo</h3>
+    <div class="flight-row">
+      <div>
+        <div class="flight-route">GRU → CTG</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.4);">Chegada Cartagena</div>
+      </div>
+      <div class="flight-time">09/05 · 15h00</div>
+    </div>
+    <div class="flight-row">
+      <div>
+        <div class="flight-route">CTG → ADZ</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.4);">San Andrés</div>
+      </div>
+      <div class="flight-time">13/05 · 11h25 → 12h50</div>
+    </div>
+    <div class="flight-row">
+      <div>
+        <div class="flight-route">ADZ → CTG</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.4);">Volta a Cartagena</div>
+      </div>
+      <div class="flight-time">17/05 · 10h20 → 11h40</div>
+    </div>
+    <div class="flight-row">
+      <div>
+        <div class="flight-route">CTG → GRU</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.4);">Volta ao Brasil</div>
+      </div>
+      <div class="flight-time">17/05 · 18h55 → 18/05 · 05h25</div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CARTAGENA =================== -->
+
+<div class="city-header cartagena fade-in">
+  <div class="city-sub">Primeira Parada</div>
+  <div class="city-name">Cartagena</div>
+  <div class="city-dates">📅 09 – 13 de maio · 4 noites</div>
+</div>
+<div class="city-divider"></div>
+
+<!-- DIA 1 -->
+
+<div class="day-block cartagena-day open fade-in" id="day1">
+  <div class="day-header" onclick="toggleDay('day1')">
+    <span class="day-pill">Sáb 09/05</span>
+    <span class="day-title">Chegada · Cidade Murada · Primeira Noite 🌙</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🌤 <strong>Previsão 09/05:</strong> ~31°C, sol pela manhã com possibilidade de chuva rápida à tarde (13h–14h). Chegada às 15h pode pegar garoa passageira — leve capa leve na mala de mão. Noite limpa e quente. UV extremo: FPS 50+ obrigatório.
+    </div>
+    <div class="section-label">🕒 Tarde — Chegada e Exploração</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🎨</div>
+      <div class="activity-info">
+        <div class="activity-name">Getsemaní — Bairro Queer</div>
+        <div class="activity-desc">O bairro mais queer-friendly de Cartagena. Arte de rua vibrante, cafés alternativos. Explore a pé logo ao chegar.</div>
+      </div>
+      <span class="activity-badge badge-gay">LGBTQ+</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🏰</div>
+      <div class="activity-info">
+        <div class="activity-name">Cidade Murada (Old Town)</div>
+        <div class="activity-desc">Patrimônio UNESCO. Ruelas coloniais, varandas floridas. Free walking tour às 16h na Plaza Santa Teresa.</div>
+      </div>
+      <span class="activity-badge badge-tour">Passeio</span>
+    </div>
+
+```
+<div class="section-label">🍽 Jantar</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🦞</div>
+  <div class="activity-info">
+    <div class="activity-name">La Cevichería</div>
+    <div class="activity-desc">Icônica. Melhor ceviche de Cartagena na Plaza San Diego. Chegue antes das 19h — fila garantida nos fins de semana.</div>
+  </div>
+  <span class="activity-badge badge-must">★ Clássico</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🌿</div>
+  <div class="activity-info">
+    <div class="activity-name">Celele — Top 50 Américas</div>
+    <div class="activity-desc">Um dos top 50 restaurantes da América Latina. Cozinha caribenha criativa em Getsemaní. Reserve antes de viajar.</div>
+  </div>
+  <span class="activity-badge badge-must">★★★</span>
+</div>
+
+<div class="section-label">🌃 Noite</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🍹</div>
+  <div class="activity-info">
+    <div class="activity-name">Alquímico</div>
+    <div class="activity-desc">Top 10 melhor bar do MUNDO (2024). 3 andares com cartas de drinks diferentes. Gay-friendly, estiloso. Abre às 19h.</div>
+  </div>
+  <span class="activity-badge badge-must">★★★</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🥂</div>
+  <div class="activity-info">
+    <div class="activity-name">El Barón</div>
+    <div class="activity-desc">Coquetelaria refinada, tapas espanholas, ambiente hipster gay-friendly. Perfeito para o pré-balada.</div>
+  </div>
+  <span class="activity-badge badge-night">Bar</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎧</div>
+  <div class="activity-info">
+    <div class="activity-name">Gabanna Bar Club ⚡ alt.</div>
+    <div class="activity-desc">3 andares gay, o mais animado e local da cidade. Piso de baixo: pista com DJ e go-go dancers. Piso de cima: dark room. Fica atrás do forte — Uber fácil. Cash only. Melhor após 23h30. Abre qua–sáb.</div>
+  </div>
+  <span class="activity-badge badge-gay">LGBTQ+ · Local</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎶</div>
+  <div class="activity-info">
+    <div class="activity-name">Bazurto Social Club ⚡ alt.</div>
+    <div class="activity-desc">Melhor bar de champeta e música caribenha ao vivo de Cartagena. Ambiente quente, colorido e dançante. Gay-friendly na prática. Abre qui–sáb. Perfeito para encerrar a primeira noite com energia local.</div>
+  </div>
+  <span class="activity-badge badge-night">Ao Vivo</span>
+</div>
+<div class="alert-box alert-tip">
+  <strong>Rota da noite:</strong> Alquímico → El Barón → Gabanna (gay) ou Bazurto Social Club (caribenho ao vivo). Peça o suco de Corozo! Use Uber ou InDriver — não pare táxi na rua.
+</div>
+```
+
+  </div>
+</div>
+<div class="day-block cartagena-day fade-in" id="day2">
+  <div class="day-header" onclick="toggleDay('day2')">
+    <span class="day-pill">Dom 10/05</span>
+    <span class="day-title">Blue Apple Beach · Sunset · Grande Balada 🏳️‍🌈</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🌤 <strong>Previsão 10/05 (domingo):</strong> ~30°C, manhã ensolarada — ótima para o barco ao Blue Apple ou Ilhas Rosario. Chuva rápida possível à tarde (14h–15h), mas não cancela passeio de barco. Leve protetor solar reef-safe. Noite limpa.
+    </div>
+    <div class="section-label">☀️ Dia — Praia Queer</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🏖</div>
+      <div class="activity-info">
+        <div class="activity-name">Blue Apple Beach Club ⭐</div>
+        <div class="activity-desc">Ilha Tierra Bomba, 20 min de barco. Beach club gay-friendly inspirado em Ibiza e Côte d'Azur. Pool party aos sábados com DJ 13h–17h (house, electro, afro, disco). Comida Michelin-listed, rooftop bar e praia própria. Reserve em blueapplebeach.com. Saída do Muelle de la Bodeguita às 10h ou 12h.</div>
+      </div>
+      <span class="activity-badge badge-must">★★★ Melhor Beach Club</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🐠</div>
+      <div class="activity-info">
+        <div class="activity-name">Ilhas Rosario / Playa Blanca (alt.)</div>
+        <div class="activity-desc">Alternativa: dia de praia com água turquesa. Saem do muelle turístico do centro. Ótimo para snorkel.</div>
+      </div>
+      <span class="activity-badge badge-beach">Praia</span>
+    </div>
+
+```
+<div class="section-label">🌅 Pôr do Sol</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🌊</div>
+  <div class="activity-info">
+    <div class="activity-name">Café del Mar — Muralhas</div>
+    <div class="activity-desc">O clássico do pôr do sol de Cartagena — em cima das muralhas históricas com vista do mar Caribenho. Chegue às 16h.</div>
+  </div>
+  <span class="activity-badge badge-must">★ Ritual</span>
+</div>
+
+<div class="section-label">🍽 Jantar</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">👨‍🍳</div>
+  <div class="activity-info">
+    <div class="activity-name">Restaurante Carmen</div>
+    <div class="activity-desc">Fine dining em casa colonial. Menu degustação 7 ou 9 cursos. Chefs formados no Le Cordon Bleu. Reserve antes. $$$</div>
+  </div>
+  <span class="activity-badge badge-must">★★★</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">💃</div>
+  <div class="activity-info">
+    <div class="activity-name">Candé (alt.) — Show Cultural</div>
+    <div class="activity-desc">Cozinha colombiana + show cultural incluído. Ambiente festivo, preço acessível. Entrada na dança é um diferencial.</div>
+  </div>
+  <span class="activity-badge badge-food">Jantar</span>
+</div>
+
+<div class="section-label">💃 Balada Gay</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🏳️‍🌈</div>
+  <div class="activity-info">
+    <div class="activity-name">Avatar Disco Bar ⭐</div>
+    <div class="activity-desc">O gay club mais bem avaliado de Cartagena (4.9★). Música latina + pop, drag shows, 2 pistas. LGBTQ+ owned. Abre 20h–3h.</div>
+  </div>
+  <span class="activity-badge badge-gay">★★★ Gay</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">💋</div>
+  <div class="activity-info">
+    <div class="activity-name">VOL. Drag Ball 🎭</div>
+    <div class="activity-desc">Drag ball/vogue esporádico dos queer cool kids de Cartagena. Catwalk, lipsync, batalhas. ~US$5. Siga @vol_oficial!</div>
+  </div>
+  <span class="activity-badge badge-gay">★ Prioridade!</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎺</div>
+  <div class="activity-info">
+    <div class="activity-name">Café Havana — Salsa ao Vivo</div>
+    <div class="activity-desc">Música ao vivo em Getsemaní a partir das 23h. Gay-friendly e animadíssimo. Melhor lugar para salsa.</div>
+  </div>
+  <span class="activity-badge badge-night">Salsa</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎶</div>
+  <div class="activity-info">
+    <div class="activity-name">Bazurto Social Club ⚡ alt.</div>
+    <div class="activity-desc">Champeta e música caribenha ao vivo. O ambiente mais autêntico de Getsemaní — colorido, dançante, gay-friendly. Boa alternativa ao Avatar para quem quer algo mais local e diferente.</div>
+  </div>
+  <span class="activity-badge badge-night">Caribenho Ao Vivo</span>
+</div>
+<div class="alert-box alert-hot">
+  <strong>⚡ Domingo é forte!</strong> Blue Apple (dia) → Café del Mar (sunset) → Carmen ou Candé (jantar) → Avatar (madrugada gay) ou Bazurto Social Club (caribenho). Use Uber.
+</div>
+```
+
+  </div>
+</div>
+
+<!-- DIA 3 -->
+
+<div class="day-block cartagena-day fade-in" id="day3">
+  <div class="day-header" onclick="toggleDay('day3')">
+    <span class="day-pill">Seg 11/05</span>
+    <span class="day-title">Cultura · Castelo · Palenque · Recovery 🏰</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🌦 <strong>Previsão 11/05 (seg):</strong> ~30°C com umidade alta. Dia típico de "recovery" — bom para passeios culturais em locais cobertos (Castelo, Palácio da Inquisição, Museus). Se for ao Totumo ou Palenque, saia antes das 9h para evitar o pico de calor e garoa da tarde. Castelo San Felipe: melhor às 17h quando refresca.
+    </div>
+    <div class="section-label">☕ Brunch</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🥑</div>
+      <div class="activity-info">
+        <div class="activity-name">Manna Café Bar</div>
+        <div class="activity-desc">Escondido em Getsemaní, ótimo brunch com ar-condicionado (alívio no calor!). Eggs Benedict, sucos frescos, atmosfera boho. ~44.000 COP/pessoa.</div>
+      </div>
+      <span class="activity-badge badge-food">Brunch</span>
+    </div>
+
+```
+<div class="section-label">🏛 Tarde Cultural</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🏰</div>
+  <div class="activity-info">
+    <div class="activity-name">Castillo San Felipe de Barajas</div>
+    <div class="activity-desc">Fortaleza do séc. XVI com túneis e vista panorâmica. Entrada ~33.000 COP. Vá às 17h para fugir do sol. Guia recomendado.</div>
+  </div>
+  <span class="activity-badge badge-must">★ Imperdível</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🌋</div>
+  <div class="activity-info">
+    <div class="activity-name">Vulcão El Totumo</div>
+    <div class="activity-desc">Banho de lama mineral terapêutico. Experiência cômica e instagramável para o grupo. Excursão de meio dia com agência.</div>
+  </div>
+  <span class="activity-badge badge-tour">Passeio</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🥁</div>
+  <div class="activity-info">
+    <div class="activity-name">Tour Palenque (alt.)</div>
+    <div class="activity-desc">1h da cidade. San Basilio de Palenque — primeiro povo livre das Américas. Cultura afro-colombiana única preservada.</div>
+  </div>
+  <span class="activity-badge badge-tour">Off the Beaten</span>
+</div>
+
+<div class="section-label">🌃 Noite Tranquila</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎵</div>
+  <div class="activity-info">
+    <div class="activity-name">La Vitrola</div>
+    <div class="activity-desc">Ambiente cubano vibrante com música ao vivo. Ponto de encontro clássico e querido de Cartagena. Jantar perfeito.</div>
+  </div>
+  <span class="activity-badge badge-food">Jantar</span>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- DIA 4 -->
+
+<div class="day-block cartagena-day fade-in" id="day4">
+  <div class="day-header" onclick="toggleDay('day4')">
+    <span class="day-pill">Ter 12/05</span>
+    <span class="day-title">Praia Local · Compras · Última Festa 🎊</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🌤 <strong>Previsão 12/05 (ter):</strong> ~31°C, manhã boa para praia — vá cedo (antes de 10h) para aproveitar o sol limpo. Tarde com chuva rápida possível: hora ideal para compras nas Bóvedas (cobertas). Noite limpa e quente — boa para última balada.
+    </div>
+    <div class="section-label">🏖 Manhã — Praia</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🤿</div>
+      <div class="activity-info">
+        <div class="activity-name">La Boquilla</div>
+        <div class="activity-desc">Praia Blue Flag, village de pescadores. Passeio de canoa pelos manguezais, kitesurf. Mais local e autêntico.</div>
+      </div>
+      <span class="activity-badge badge-beach">Praia</span>
+    </div>
+
+```
+<div class="section-label">🛍 Tarde — Compras</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">💎</div>
+  <div class="activity-info">
+    <div class="activity-name">Las Bóvedas</div>
+    <div class="activity-desc">Lojinhas artesanais dentro das muralhas. Souvenirs, artesanato local, esmeraldas colombianas.</div>
+  </div>
+  <span class="activity-badge badge-tour">Compras</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">👗</div>
+  <div class="activity-info">
+    <div class="activity-name">Foto com Palenqueras</div>
+    <div class="activity-desc">Icônicas vendedoras de frutas em trajes coloridos pelo centro histórico. Combine o valor antes (~50.000 COP).</div>
+  </div>
+  <span class="activity-badge badge-tour">Cultura</span>
+</div>
+
+<div class="section-label">🎊 Última Noite em Cartagena</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🍣</div>
+  <div class="activity-info">
+    <div class="activity-name">Boheme</div>
+    <div class="activity-desc">Sushi, tapas criativas, drinques elaborados e ambiente animado. Estilo elegante e descontraído. Ideal para celebração.</div>
+  </div>
+  <span class="activity-badge badge-food">★ Celebração</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🏳️‍🌈</div>
+  <div class="activity-info">
+    <div class="activity-name">Avatar Disco Bar — Bis!</div>
+    <div class="activity-desc">Última chance no melhor gay club de Cartagena. Terça pode ser mais intimista — tem seu charme. Fechar a viagem dançando!</div>
+  </div>
+  <span class="activity-badge badge-gay">★★★ Chave de Ouro</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎧</div>
+  <div class="activity-info">
+    <div class="activity-name">Gabanna Bar Club</div>
+    <div class="activity-desc">3 andares gay, o mais local e animado da cidade. Piso de baixo: pista com DJ e go-go dancers. Piso de cima: dark room. Fica atrás do forte — Uber fácil. Cash only. Melhor após 23h30.</div>
+  </div>
+  <span class="activity-badge badge-gay">LGBTQ+ · Local</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎵</div>
+  <div class="activity-info">
+    <div class="activity-name">Roma Club Video Bar</div>
+    <div class="activity-desc">Club gay na Av. Santander, 2º andar do Mega Tiendas. Duas pistas com Latin pop e eletrônico. Atmosfera acolhedora, drinks acessíveis, frequentado por locais e turistas.</div>
+  </div>
+  <span class="activity-badge badge-gay">LGBTQ+</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🥁</div>
+  <div class="activity-info">
+    <div class="activity-name">Bazurto Social Club ⚡ alt. eletrônico</div>
+    <div class="activity-desc">Melhor da cidade para fechar a última noite em Cartagena com energia local. Champeta e ritmos caribenhos ao vivo, atmosfera quente e dançante, gay-friendly. Abre qui–sáb.</div>
+  </div>
+  <span class="activity-badge badge-night">⚡ Ao Vivo</span>
+</div>
+<div class="alert-box alert-hot">
+  <strong>🎊 Última noite em Cartagena:</strong> Gay: Avatar → Gabanna → Roma Club. Ao vivo/caribenho: Bazurto Social Club. Alquímico para começar sempre. Misture o que tiver energia!
+</div>
+```
+
+  </div>
+</div>
+
+<!-- DIA 5 - Partida Cartagena -->
+
+<div class="day-block cartagena-day fade-in" id="day5">
+  <div class="day-header" onclick="toggleDay('day5')">
+    <span class="day-pill">Qua 13/05</span>
+    <span class="day-title">Café Final · Partida p/ San Andrés ✈️</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="section-label">☕ Manhã</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">☕</div>
+      <div class="activity-info">
+        <div class="activity-name">Caffe Lunatico</div>
+        <div class="activity-desc">Um dos mais bem avaliados da cidade. Café da manhã final antes do voo.</div>
+      </div>
+      <span class="activity-badge badge-food">Café</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">📸</div>
+      <div class="activity-info">
+        <div class="activity-name">Golden Hour na Cidade Murada</div>
+        <div class="activity-desc">Pela manhã as ruelas coloniais ficam quase desertas — luz perfeita para fotos. Caminhem pelas muralhas pela última vez.</div>
+      </div>
+      <span class="activity-badge badge-must">★ Memória</span>
+    </div>
+    <div class="alert-box alert-warn">
+      <strong>✈ Voo:</strong> CTG → ADZ às <strong>11h25</strong> (chegada 12h50). Aeroporto Rafael Núñez fica a ~15 min de Uber do centro histórico.
+    </div>
+  </div>
+</div>
+
+<!-- TRANSITION -->
+
+<div class="transition-card fade-in">
+  <div class="transition-icon">✈️</div>
+  <div class="transition-text">
+    <h4>Cartagena → San Andrés</h4>
+    <p>13/05 · 11h25 → 12h50 · Chegando no Mar das Sete Cores 🌊</p>
+  </div>
+</div>
+
+<!-- =================== SAN ANDRÉS =================== -->
+
+<div class="city-header sanandres fade-in">
+  <div class="city-sub">Segunda Parada</div>
+  <div class="city-name">San Andrés</div>
+  <div class="city-dates">📅 13 – 17 de maio · 4 noites</div>
+</div>
+<div class="city-divider"></div>
+
+<!-- DIA 6 -->
+
+<div class="day-block sanandres-day fade-in" id="day6">
+  <div class="day-header" onclick="toggleDay('day6')">
+    <span class="day-pill">Qua 13/05</span>
+    <span class="day-title">Chegada · Spratt Bight · Zona Rosa 🌊</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🌤 <strong>Previsão 13/05 — San Andrés:</strong> ~28–30°C, temperatura da água 28°C. Maio tem ~10 dias de chuva no mês — geralmente chuvas passageiras de tarde que não cancelam atividades. Chegada ao meio-dia: tarde pode ter garoa leve. Noite quase sempre limpa. Mar calmo — ótimo para snorkel.
+    </div>
+    <div class="section-label">🏖 Tarde — Primeiros Mergulhos de Olhos</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🏖</div>
+      <div class="activity-info">
+        <div class="activity-name">Praia Spratt Bight</div>
+        <div class="activity-desc">Praia principal com 450m. Mar calmo e cristalino no centro da cidade. Primeiro contato com o Mar das Sete Cores.</div>
+      </div>
+      <span class="activity-badge badge-beach">★ Chegada</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🛍</div>
+      <div class="activity-info">
+        <div class="activity-name">Calle Peatonal</div>
+        <div class="activity-desc">Rua de pedestres com comércios locais, lojas duty free, artesanato e comida de rua. Perfeito para se situar na ilha.</div>
+      </div>
+      <span class="activity-badge badge-tour">Orientação</span>
+    </div>
+
+```
+<div class="section-label">🦞 Jantar</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🌊</div>
+  <div class="activity-info">
+    <div class="activity-name">La Regatta ⭐</div>
+    <div class="activity-desc">O melhor restaurante de San Andrés, literalmente sobre o mar. Garras de caranguejo ao alho, cauda de lagosta em bechamel, búzios no leite de coco.</div>
+  </div>
+  <span class="activity-badge badge-must">★★★ Joia</span>
+</div>
+
+<div class="section-label">🌃 Noite — Exploração Tranquila</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🥥</div>
+  <div class="activity-info">
+    <div class="activity-name">Coco Loco Disco Bar</div>
+    <div class="activity-desc">Na Av. Colombia, Zona Rosa. Os melhores DJs do arquipélago, noites caribenhas animadas. Mistura de turistas e locais. Eletrônico, reggaeton e salsa.</div>
+  </div>
+  <span class="activity-badge badge-night">★ Zona Rosa</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🍹</div>
+  <div class="activity-info">
+    <div class="activity-name">Banzai Cocktail Bar</div>
+    <div class="activity-desc">Lounge mais tranquilo e aconchegante, popular com locais. Boa seleção de drinks caribenhos. Ótimo para bate-papo e conhecer a ilha numa quarta mais relaxada.</div>
+  </div>
+  <span class="activity-badge badge-night">Lounge</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎶</div>
+  <div class="activity-info">
+    <div class="activity-name">Blue Deep Club</div>
+    <div class="activity-desc">Maior e mais famoso club de San Andrés. Salsa, reggaeton, eletrônica e house. Gay-friendly. Pista animada e quente.</div>
+  </div>
+  <span class="activity-badge badge-night">★ Referência</span>
+</div>
+<div class="alert-box alert-tip">
+  <strong>Quarta é tranquila:</strong> Conheça a ilha e vá dormir cedo para o dia de passeios de barco na quinta!
+</div>
+```
+
+  </div>
+</div>
+
+<!-- DIA 7 -->
+
+<div class="day-block sanandres-day fade-in" id="day7">
+  <div class="day-header" onclick="toggleDay('day7')">
+    <span class="day-pill">Qui 14/05</span>
+    <span class="day-title">Johnny Cay + El Acuario · Snorkel no Paraíso 🐠</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🌊 <strong>Previsão 14/05 (qui) — Dia de barco:</strong> ~29°C, temperatura da água 28°C. Manhã ideal para passeio — saia às 9h para aproveitar o mar mais calmo. Chuva passageira possível entre 14h–16h, mas não cancela. Se o mar estiver agitado, Johnny Cay pode ter ondas no lado aberto — bom para quem curte! El Acuario sempre calmo.
+    </div>
+    <div class="alert-box alert-warn">
+      <strong>⚡ Reserve no dia anterior!</strong> Passeio sai do Muelle Tonino ou Casa de la Cultura às 9h. Combo ~$35–50 USD/pessoa.
+    </div>
+    <div class="section-label">🚢 Dia Inteiro — Passeio de Barco (9h → 17h)</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🏝</div>
+      <div class="activity-info">
+        <div class="activity-name">Johnny Cay ⭐</div>
+        <div class="activity-desc">Paraíso dentro do paraíso. Mar azul fluorescente vibrante. Piscinas naturais, iguanas, fauna preservada. A mais linda ilhota do Caribe colombiano.</div>
+      </div>
+      <span class="activity-badge badge-must">★★★</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🐡</div>
+      <div class="activity-info">
+        <div class="activity-name">El Acuario + Haynes Cay</div>
+        <div class="activity-desc">Aquário natural com peixes coloridos, arraias, corais e pequenos tubarões. Água cristalina. Haynes Cay fica do lado — travessia a pé! Restaurantes para almoço.</div>
+      </div>
+      <span class="activity-badge badge-must">★★★ Snorkel</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🦈</div>
+      <div class="activity-info">
+        <div class="activity-name">Combo Manguezais + Arraias (opt.)</div>
+        <div class="activity-desc">Versão ampliada com tour pelos manguezais de caiaque e parada para nadar com arraias. Acrescenta 1h ao dia.</div>
+      </div>
+      <span class="activity-badge badge-tour">Opcional</span>
+    </div>
+
+```
+<div class="section-label">🌙 Noite</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🍋</div>
+  <div class="activity-info">
+    <div class="activity-name">PerúWok — Ceviche ⭐</div>
+    <div class="activity-desc">Cozinha peruana com frutos do mar frescos do Caribe. O melhor ceviche da ilha segundo viajantes brasileiros. Vista para o mar.</div>
+  </div>
+  <span class="activity-badge badge-must">★★★</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🎵</div>
+  <div class="activity-info">
+    <div class="activity-name">Big Mama Reggae Bar</div>
+    <div class="activity-desc">Melhor bar de reggae da ilha. Franz te recebe com um sorriso e um drink. Praia, reggae, mar. Gay-friendly e descontraído.</div>
+  </div>
+  <span class="activity-badge badge-night">★ Caribenho</span>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- DIA 8 -->
+
+<div class="day-block sanandres-day fade-in" id="day8">
+  <div class="day-header" onclick="toggleDay('day8')">
+    <span class="day-pill">Sex 15/05</span>
+    <span class="day-title">Volta de Scooter · Rocky Cay · La Piscinita 🛵</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🪂 <strong>Previsão 15/05 (sex) — Melhor dia para Parasail:</strong> Ventos de 15–20 km/h previstos de manhã — condição ideal para parasail (voo estável e seguro). Faça às <strong>9h ou 11h</strong>, antes do vento aumentar à tarde. ~28°C, mar calmo. Tarde com possibilidade de chuva rápida: aproveite para o West View (protegido) ou Rocky Cay.
+    </div>
+    <div class="section-label">🪂 Manhã — Parasail PRIMEIRO! (9h)</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🪂</div>
+      <div class="activity-info">
+        <div class="activity-name">Parasail — Mar das Sete Cores do Alto ⭐</div>
+        <div class="activity-desc">Voe a 80–120m sobre o mar caribenho. 15 min de voo + passeio de barco pela baía (~1,5h no total). Podem ir em dupla ou trio. Ponto de saída: Muelle Cotton Cay (em frente à Polícia).<br><br>🛒 <strong>Reserve antes:</strong> <strong>@sanandrescondavid</strong> (DM/WhatsApp, já conhecem vocês) · <strong>Marine Parasail</strong> (marineparasail.com) · <strong>Civitatis</strong> (civitatis.com/br/san-andres/parasailing, cancelamento grátis 48h) · <strong>Decolar</strong> (Parasail of Madness). Preço: ~$25–40 USD/pessoa.</div>
+      </div>
+      <span class="activity-badge badge-must">★★★ Adrenalina</span>
+    </div>
+    <div class="section-label">🛵 Depois do Parasail — Tour pela Ilha</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🛵</div>
+      <div class="activity-info">
+        <div class="activity-name">Aluguel de Scooter / Golf Cart</div>
+        <div class="activity-desc">A melhor forma de explorar San Andrés! 2 scooters ou 1 golf cart para os 4. A ilha tem 27km² — dá a volta em 1h. ~100.000–150.000 COP/dia.</div>
+      </div>
+      <span class="activity-badge badge-must">★ Obrigatório</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🌀</div>
+      <div class="activity-info">
+        <div class="activity-name">Hoyo Soplador</div>
+        <div class="activity-desc">Fenômeno geológico único: ondas que forçam jatos d'água pelas rochas chegando a 20m de altura. Sul da ilha. Vá no fim da manhã.</div>
+      </div>
+      <span class="activity-badge badge-tour">Natural</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🐟</div>
+      <div class="activity-info">
+        <div class="activity-name">La Piscinita (Natural Pool)</div>
+        <div class="activity-desc">Piscina natural repleta de peixes coloridos. Snorkel sem barco — acesso direto pela costa. Fotogênica e hipnótica.</div>
+      </div>
+      <span class="activity-badge badge-beach">★★ Snorkel</span>
+    </div>
+
+```
+<div class="section-label">🏖 Tarde</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">⚓</div>
+  <div class="activity-info">
+    <div class="activity-name">Rocky Cay</div>
+    <div class="activity-desc">Mais tranquila e afastada. Maré baixa: caminha até a ilhota ao lado. Tem um navio encalhado para snorkel!</div>
+  </div>
+  <span class="activity-badge badge-beach">Tranquila</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🤿</div>
+  <div class="activity-info">
+    <div class="activity-name">West View — Helmet Diving</div>
+    <div class="activity-desc">Mergulho com capacete — caminha pelo fundo do mar sem curso de mergulho. Corais, peixes e arraias ao alcance da mão.</div>
+  </div>
+  <span class="activity-badge badge-must">★ Único</span>
+</div>
+
+<div class="section-label">🎊 Sexta Esquenta!</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🦑</div>
+  <div class="activity-info">
+    <div class="activity-name">Capitan Mandy</div>
+    <div class="activity-desc">Melhor custo-benefício em frutos do mar. Cazuela de mariscos, rondón, paella, polvo. Porções fartas e preços ótimos.</div>
+  </div>
+  <span class="activity-badge badge-food">★★ C/B</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🌈</div>
+  <div class="activity-info">
+    <div class="activity-name">Blue Deep → Coco Loco → LightHouse</div>
+    <div class="activity-desc">Rota da sexta: LightHouse Lounge (Av. Colombia, Sector Hansa) para começar com drinks bem feitos e vibe sofisticada → Blue Deep para madrugada com salsa, eletrônico e reggaeton → Coco Loco para variar entre os clubs da Zona Rosa. Sexta começa a esquentar!</div>
+  </div>
+  <span class="activity-badge badge-night">★★ Melhor Sexta</span>
+</div>
+<div class="alert-box alert-tip">
+  <strong>💡 San Andrés é caribenha:</strong> Não há cena underground eletrônica como em Cartagena. O Blue Deep é o mais próximo — reggaeton, eletrônico e salsa até as 3h. Éxtasis Discoteca (Hotel Sol Caribe) é a opção mais "club" da ilha, com eletrônico e festas temáticas. Para eletrônico pesado, o destino é Cartagena.
+</div>
+```
+
+  </div>
+</div>
+<div class="day-block sanandres-day fade-in" id="day9">
+  <div class="day-header" onclick="toggleDay('day9')">
+    <span class="day-pill">Sáb 16/05</span>
+    <span class="day-title">Kayak de Vidro · Pôr do Sol · Grande Festa 🎉</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-weather">
+      🌤 <strong>Previsão 16/05 (sáb):</strong> ~29°C, manhã excelente para o kayak de vidro (manguezais são protegidos do vento). Pôr do sol deve estar lindo — vá à Spratt Bight entre 17h30–18h. Sábado é a grande noite: clima tende a limpar à noite. Hidrate muito durante o dia antes da madrugada.
+    </div>
+    <div class="section-label">🚣 Manhã — Passeio Especial</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🛶</div>
+      <div class="activity-info">
+        <div class="activity-name">Kayak de Vidro nos Manguezais ⭐</div>
+        <div class="activity-desc">Caiaque transparente em área de preservação. Guias explicam o ecossistema. Avistamento de aves, caranguejos e lagartos. Exclusivo de San Andrés. Reserve com antecedência!</div>
+      </div>
+      <span class="activity-badge badge-must">★★★ Inesquecível</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🏝</div>
+      <div class="activity-info">
+        <div class="activity-name">Cayo Bolívar (opcional)</div>
+        <div class="activity-desc">A 32km. Praia selvagem quase intocada. Para quem quer um Caribe aventureiro. Dia inteiro com agência local.</div>
+      </div>
+      <span class="activity-badge badge-tour">Aventura</span>
+    </div>
+
+```
+<div class="section-label">🌅 Tarde — Pôr do Sol</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🥥</div>
+  <div class="activity-info">
+    <div class="activity-name">Spratt Bight + Coco Loco</div>
+    <div class="activity-desc">Tarde relaxada na praia central. O pôr do sol de San Andrés tingindo o mar de dourado é espetacular. Compre um Coco Loco de ambulante — ritual da ilha!</div>
+  </div>
+  <span class="activity-badge badge-beach">Ritual 🥥</span>
+</div>
+
+<div class="section-label">🦞 Jantar de Sábado</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">🌊</div>
+  <div class="activity-info">
+    <div class="activity-name">La Regatta — 2ª vez! ⭐</div>
+    <div class="activity-desc">Vale repetir — peça o que não pediu na primeira visita. Lagosta, cazuela de mariscos, carpaccio de polvo. Reserve com antecedência.</div>
+  </div>
+  <span class="activity-badge badge-must">★★★ Sábado</span>
+</div>
+
+<div class="section-label">🎊 Grande Balada — Sábado!</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">💋</div>
+  <div class="activity-info">
+    <div class="activity-name">Blue Deep → Éxtasis Discoteca</div>
+    <div class="activity-desc">Sábado é o ápice da noite em San Andrés. Blue Deep para a madrugada com toda a energia da ilha — salsa, reggaeton e eletrônico. Éxtasis (Hotel Sol Caribe) para quem quer vibe mais "club" e festas temáticas com eletrônico.</div>
+  </div>
+  <span class="activity-badge badge-night">★★★ A Noite!</span>
+</div>
+<div class="activity-card" onclick="toggleCheck(this)">
+  <div class="check-box"></div>
+  <div class="activity-emoji">💃</div>
+  <div class="activity-info">
+    <div class="activity-name">Coco Loco Disco Bar</div>
+    <div class="activity-desc">Na Av. Colombia, Zona Rosa. Música latina, reggaeton e eletrônica. Alternativa ao Blue Deep ou boa opção para variar.</div>
+  </div>
+  <span class="activity-badge badge-night">Club</span>
+</div>
+<div class="alert-box alert-hot">
+  <strong>🔥 Sábado é o melhor!</strong> Blue Deep, Coco Loco e Éxtasis ficam animados até 2h–3h. Use táxi à noite.
+</div>
+```
+
+  </div>
+</div>
+
+<!-- DIA 10 - Partida -->
+
+<div class="day-block sanandres-day fade-in" id="day10">
+  <div class="day-header" onclick="toggleDay('day10')">
+    <span class="day-pill">Dom 17/05</span>
+    <span class="day-title">Manhã Final · Compras Duty Free · Partida ✈️</span>
+    <span class="day-toggle">▾</span>
+  </div>
+  <div class="day-content">
+    <div class="alert-box alert-warn">
+      <strong>✈ Atenção:</strong> Voo ADZ → CTG às <strong>10h20</strong>. O aeroporto fica a 5 min de táxi do centro. Chegue cedo! Taxa de saída ~137.000 COP/pessoa.
+    </div>
+    <div class="section-label">☕ Manhã Final</div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">☕</div>
+      <div class="activity-info">
+        <div class="activity-name">Café Café — Vista pro Mar</div>
+        <div class="activity-desc">Na orla de Spratt Bight. Café da manhã final com vista pro mar. Rápido, gostoso, acessível.</div>
+      </div>
+      <span class="activity-badge badge-food">Café</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">🥃</div>
+      <div class="activity-info">
+        <div class="activity-name">Duty Free — Zona Franca! ⭐</div>
+        <div class="activity-desc">San Andrés é zona franca. Rum colombiano, perfumes importados e eletrônicos bem mais baratos. Até US$500 por pessoa. Leve rum e perfume!</div>
+      </div>
+      <span class="activity-badge badge-must">★ Imperdível</span>
+    </div>
+    <div class="activity-card" onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <div class="activity-emoji">📸</div>
+      <div class="activity-info">
+        <div class="activity-name">Última Foto no Mar das Sete Cores</div>
+        <div class="activity-desc">5 minutos na Spratt Bight para a foto coletiva com o mar ao fundo. Memória eterna da viagem!</div>
+      </div>
+      <span class="activity-badge badge-must">★ Memória</span>
+    </div>
+    <div class="alert-box alert-tip">
+      <strong>🌙 Noite em Cartagena:</strong> Chegada CTG ~11h40. Voo de volta GRU às 18h55. Tarde livre no centro histórico!
+    </div>
+  </div>
+</div>
+
+<!-- DICAS PRÁTICAS -->
+
+<div class="notes-section fade-in">
+  <div class="notes-label">💡 Dicas Práticas — Guia de Bolso</div>
+  <div class="notes-grid">
+    <div class="note-card">
+      <div class="note-title" style="color:var(--coral)">🚕 Transporte</div>
+      <div class="note-text">Cartagena: Uber e InDriver (não pare táxi na rua à noite). San Andrés: scooter de dia (~100k COP), táxi à noite — acerte o preço antes.</div>
+    </div>
+    <div class="note-card">
+      <div class="note-title" style="color:var(--gold)">💵 Dinheiro</div>
+      <div class="note-text">Leve pesos colombianos em espécie. Gabanna e Roma Club só aceitam cash. San Andrés é mais cara que o restante da Colômbia. Câmbio: R$1 ≈ 1.100 COP.</div>
+    </div>
+    <div class="note-card">
+      <div class="note-title" style="color:var(--teal)">🌊 Protetor Solar</div>
+      <div class="note-text">Use reef-safe (biodegradável) em San Andrés — obrigatório em El Acuario e Johnny Cay. As autoridades fiscalizam. Compre antes de viajar!</div>
+    </div>
+    <div class="note-card">
+      <div class="note-title" style="color:var(--lavender)">🌈 Cena Gay</div>
+      <div class="note-text">Cartagena: Avatar (qui–dom) + Gabanna (qua–sáb) + Roma Club. San Andrés: Blue Deep + Coco Loco + Éxtasis. Ambas muito acolhedoras para casais do mesmo sexo. Clima caribenho, sem tensão.</div>
+    </div>
+    <div class="note-card">
+      <div class="note-title" style="color:var(--pink)">📱 Reservas</div>
+      <div class="note-text">Reserve antes: Celele e Carmen (CTG). Blue Apple Beach: blueapplebeach.com. Johnny Cay: chega cedo às 9h no Muelle Tonino. Café del Mar: às 16h.</div>
+    </div>
+    <div class="note-card">
+      <div class="note-title" style="color:var(--ocean)">✈️ Taxa de Turismo</div>
+      <div class="note-text">San Andrés cobra ~137.000 COP/pessoa na chegada (normalmente no bilhete). Sem comprovante, não embarcam. Confirme antes!</div>
+    </div>
+    <div class="note-card">
+      <div class="note-title" style="color:var(--gold)">🏢 Agências Confiáveis</div>
+      <div class="note-text"><strong>Cartagena:</strong> Félix (+57 310 368 3108), VIP Tour (+57 300 166 4732). <strong>San Andrés:</strong> VSA (viajandosanandres.com.br), @sanandrescondavid.<br><br>🪂 <strong>Parasail em San Andrés:</strong> Marine Parasail (marineparasail.com) · Civitatis (cancelamento grátis 48h) · Decolar (Parasail of Madness) · @sanandrescondavid. Melhor horário: 9h ou 11h. ~$25–40 USD/pessoa.</div>
+    </div>
+    <div class="note-card">
+      <div class="note-title" style="color:var(--teal)">🎉 VOL. Drag Ball</div>
+      <div class="note-text">Evento queer mais especial de Cartagena! Aviso com no máximo 1 semana. Siga @vol_oficial no Instagram AGORA e ative notificações. Se rolar = prioridade!</div>
+    </div>
+    <div class="note-card" style="grid-column: 1 / -1;">
+      <div class="note-title" style="color:var(--ocean)">🌦 Clima — Resumo da Viagem</div>
+      <div class="note-text"><strong>Cartagena (9–13/05):</strong> ~30–33°C, chuvas rápidas à tarde (13h–15h) — não cancela passeios. Manhãs sempre ensolaradas. Passeios ao ar livre: antes das 10h ou após as 17h. <strong>San Andrés (13–17/05):</strong> ~28–30°C, temperatura da água 28°C. ~10 dias de chuva no mês = pancadas passageiras de tarde. Mar calmo, ideal para snorkel e mergulho. <strong>Parasail: melhor na sexta 15/05 de manhã (9h–11h) com ventos estáveis.</strong> Protetor solar FPS 50+ obrigatório os 9 dias.</div>
+    </div>
+    <div class="note-card" style="grid-column: 1 / -1;">
+      <div class="note-title" style="color:var(--pink)">⚡ Cena Eletrônica — Onde Ir</div>
+      <div class="note-text"><strong>Cartagena:</strong> Bazurto Social Club (champeta/caribenho ao vivo, qui–sáb) e Roma Club (eletrônico gay, Av. Santander). <strong>San Andrés:</strong> Éxtasis Discoteca (Hotel Sol Caribe) — eletrônico e festas temáticas, a vibe mais "club" da ilha. <strong>Motion Fest Colombia</strong> (@motionfestcolombia) — festival gay eletrônico internacional em Cartagena, edição 2025 em agosto. Fora da sua janela, mas siga no Instagram.</div>
+    </div>
+  </div>
+</div>
+
+<footer>🌈 Colombia Gay · Mai 2025 · 4 amigos · Caribe Colombiano · Mar das Sete Cores 🌊</footer>
+
+<script>
+  // Toggle day blocks
+  function toggleDay(id) {
+    const block = document.getElementById(id);
+    block.classList.toggle('open');
+  }
+
+  // Toggle activity check
+  function toggleCheck(card) {
+    card.classList.toggle('checked');
+    updateCounter();
+  }
+
+  // Counter
+  function updateCounter() {
+    const total = document.querySelectorAll('.activity-card').length;
+    const done = document.querySelectorAll('.activity-card.checked').length;
+    const el = document.getElementById('counter');
+    el.textContent = `☑ ${done} / ${total} feitos`;
+    el.style.color = done === 0 ? 'var(--teal)' : done === total ? 'var(--gold)' : 'var(--teal)';
+
+    // Progress
+    document.getElementById('progressBar').style.width = (done / total * 100) + '%';
+  }
+
+  // Scroll animation
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Init counter
+  updateCounter();
+</script>
+
+</body>
+</html>
